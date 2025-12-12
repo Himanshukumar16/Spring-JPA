@@ -3,12 +3,12 @@ package Spring_JPA.First.model;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
 @Component
-//@Scope("prototype")
 @Entity
-@Table(name = "student")
+@Scope("prototype")
 public class Student {
     @Id
     private int sid;
