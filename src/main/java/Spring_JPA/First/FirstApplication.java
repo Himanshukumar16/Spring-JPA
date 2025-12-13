@@ -36,12 +36,11 @@ public class FirstApplication {
 		r.save(s2);
 		r.save(s3);
 
-		List<Student> s = r.findAll();
+		List<Student> s = r.findByName("Karun");
 		for(Student stu : s) {
-			System.out.println(stu.getSid()+" : "+stu.getName());
+			System.out.println("id : "+stu.getSid()+" marks : "+stu.getMarks());
 		}
 
-		System.out.println(r.findById(2));
 	}
 
 }
